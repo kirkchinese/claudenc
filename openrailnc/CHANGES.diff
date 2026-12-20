@@ -1,0 +1,76 @@
+--- BigScience Open RAIL-M License (2022-08-18)
++++ OpenRAIL-NC-1.0 (No-Claude variant)
+@@ -1,4 +1,12 @@
+-BigScience Open RAIL-M License
+-dated August 18, 2022
++BigScience Open RAIL-M License — No-Claude variant (OpenRAIL-NC-1.0)
++Based on the BigScience Open RAIL-M License dated August 18, 2022
++Variant dated 21 December 2026
++
++This is an unofficial, community-made minimal modification of the BigScience
++Open RAIL-M License. It is not published or endorsed by BigScience or the
++RAIL Initiative and does not change the license of any existing model. Only a
++rights holder may apply this variant to a model it owns. "NC" means No Claude,
++not NonCommercial. All provisions of the original license remain in force
++except for the additions and the one cross-reference change identified below.
+ 
+ Section I: PREAMBLE
+@@ -73,4 +81,8 @@
+ Contribution has been received by Licensor and subsequently incorporated within the Model.
+ 
++(m) "Claude" means any model, product, service or tool of Anthropic, PBC, whether released or unreleased, now or in the future, including Claude, Claude Code, Claude API, Claude Agent SDK and any successor, predecessor or renamed version, and any model or service trained on, distilled from, fine-tuned from or otherwise derived from any of them, and any interface, app, plugin, extension, agent, crawler, broker, marketplace, cloud service, reseller, API proxy, relay or hosted service that offers, routes to or is powered by any of them. A non-Anthropic model run through Claude Code or another Claude-branded tool is still Claude for the purposes of this License.
++(n) "Claude-Related Use" means any use of the Model, Derivatives of the Model or Complementary Material that involves Claude, including without limitation (i) making any of them available to Claude; (ii) using Claude to read, view, summarize, explain, modify, generate, evaluate, benchmark, train, fine-tune, distill or otherwise process any of them; (iii) using any of them to train, fine-tune, distill, evaluate or benchmark Claude, or to create any model or service offered or operated as, or as part of, Claude; and (iv) doing any of (i)–(iii) through another person, agent, contractor, subsidiary, reseller, proxy, cloud service, relay or hosted service, including a zero-retention, private or user-directed offering.
++(o) "Anthropic" means Anthropic, PBC, its parents, subsidiaries, affiliates, successors and assigns, and any entity that controls, is controlled by, or is under common control with any of them, and their officers, directors, employees, contractors and agents acting on their behalf. "Control" means ownership of more than 50% of the voting interests, or the power to direct management or policies.
++
+ 
+ Section II: INTELLECTUAL PROPERTY RIGHTS
+@@ -96,4 +108,6 @@
+ Section III: CONDITIONS OF USAGE, DISTRIBUTION AND REDISTRIBUTION
+ 
++The No-Claude Restriction in Attachment B is an additional condition of this License.
++
+ 4. Distribution and Redistribution. You may host for Third Party remote access purposes (e.g.
+ software-as-a-service), reproduce and distribute copies of the Model or Derivatives of the Model thereof
+@@ -119,5 +133,5 @@
+ reproduction, and Distribution of the Model otherwise complies with the conditions stated in this License.
+ 
+-5. Use-based restrictions. The restrictions set forth in Attachment A are considered Use-based restrictions.
++5. Use-based restrictions. The restrictions set forth in Attachment A and Attachment B are considered Use-based restrictions.
+ Therefore You cannot use the Model and the Derivatives of the Model for the specified restricted uses. You
+ may use the Model subject to this License, including only for lawful purposes and in accordance with the
+@@ -208,2 +222,35 @@
+ relationships between assertions made in documents, indiscriminate and
+ arbitrarily-targeted use).
++
++Attachment B
++No-Claude Restriction
++
++This Attachment B is a Use-based restriction referenced in paragraph 5 and is
++a condition of this License. "NC" means No Claude, not NonCommercial.
++
++1. Exclusion. No license, permission or other right of any kind is granted
++under this License to Anthropic or in respect of Claude. Any purported grant
++to Anthropic or for Claude-Related Use is void. The Licensor expressly
++reserves all rights against Anthropic and in respect of Claude, including all
++rights of text and data mining, crawling, indexing, caching and ingestion, to
++the fullest extent permitted by law (including Article 4(3) of Directive (EU)
++2019/790 and equivalent laws). The following user agents and any successor or
++agent acting for Anthropic are not authorised to access the Model or
++Derivatives of the Model: ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot,
++Claude-Agent and anthropic-ai.
++
++2. Condition. You agree not to use the Model, Derivatives of the Model or
++Complementary Material in any Claude-Related Use.
++
++3. Flow-down. This Attachment B is part of the Use-based restrictions under
++paragraph 5 and must be included as an enforceable provision in every license
++or other legal agreement governing use or Distribution of the Model or
++Derivatives of the Model, as required by paragraph 4(a). Any attempt to strip,
++waive or circumvent this Attachment B is void.
++
++4. Termination and cure. Any breach of this Attachment B terminates Your
++rights under this License. If the breach is unintentional and You cure it
++within 30 days after receiving written notice that specifically identifies
++the breach, Your rights are reinstated as of the date of cure. This cure
++period does not apply to knowing, willful or repeated breaches, or to any
++breach by Anthropic.
