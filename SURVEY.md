@@ -39,7 +39,7 @@
 | 硬件 | **CERN-OHL-P / -W / -S**、Solderpad、TAPR OHL |
 | 文档 | **GFDL-1.3**、**CC-BY-ND-4.0**（CC-BY-NC 系本身已非开源） |
 | 数据 | **CDLA-Permissive-2.0 / CDLA-Sharing-1.0** |
-| 模型权重 | **OpenRAIL 系** → 已补上 [`OpenRAIL-NC-1.0`](./openrailnc/)（BigScience OpenRAIL-M 原文的最小变体）与 [`DeepSeekNC-1.0`](./deepseeknc/)（DeepSeek License Agreement 1.0 的最小变体）；其它自定义权重许可仍空 |
+| 模型权重 | **OpenRAIL 系** → 已补上 [`OpenRAIL-NC-1.0`](https://github.com/kirkchinese/openrail-nc)（BigScience OpenRAIL-M 原文的最小变体）与 [`DeepSeekNC-1.0`](https://github.com/kirkchinese/deepseeknc)（DeepSeek License Agreement 1.0 的最小变体）；其它自定义权重许可仍空 |
 | 冷门宽松族 | **MIT-0、BSD-1-Clause、BSD-4-Clause、Artistic-2.0、AFL-3.0、MS-PL、PostgreSQL、Python-2.0、PHP-3.01、NCSA、X11、OpenSSL、WTFPL、Blue Oak Model License、MulanPSL-2.0、MulanPubL-2.0** |
 | 源码可得 | SSPL-1.0、Elastic License 2.0、BUSL-1.1、Fair Source |
 

@@ -8,8 +8,8 @@
 - 英文法律文本（为准）：[`LICENSE`](./LICENSE)
 - 中文参考译文：[`LICENSE.zh.md`](./LICENSE.zh.md)
 - 生态扫描与缺口：[`SURVEY.md`](./SURVEY.md)
-- OpenRAIL-M 的 No-Claude 变体：[`openrailnc/`](./openrailnc/)
-- DeepSeek License Agreement 的 No-Claude 变体：[`deepseeknc/`](./deepseeknc/)
+- OpenRAIL-M 的 No-Claude 变体（独立仓库）：[kirkchinese/openrail-nc](https://github.com/kirkchinese/openrail-nc)
+- DeepSeek License Agreement 的 No-Claude 变体（独立仓库）：[kirkchinese/deepseeknc](https://github.com/kirkchinese/deepseeknc)
 
 ## 为什么还多一个
 
@@ -17,7 +17,7 @@
 
 还没被覆盖的，主要是：
 
-- **作品类型**：字体（SIL OFL）、硬件（CERN-OHL）、文档（GFDL、CC-BY-ND）、数据（CDLA）、模型权重（OpenRAIL → 已补 [`OpenRAIL-NC-1.0`](./openrailnc/)）没有对应的 No-Claude 版本；
+- **作品类型**：字体（SIL OFL）、硬件（CERN-OHL）、文档（GFDL、CC-BY-ND）、数据（CDLA）、模型权重（OpenRAIL → 已补 [`OpenRAIL-NC-1.0`](https://github.com/kirkchinese/openrail-nc)）没有对应的 No-Claude 版本；
 - **冷门许可族**：MIT-0、BSD-4-Clause、Artistic-2.0、AFL-3.0、MS-PL、PostgreSQL、Python-2.0、PHP-3.01、NCSA、X11、OpenSSL、WTFPL、Blue Oak、MulanPSL-2.0、MulanPubL-2.0 等，没有变体；
 - **条款**：没人明写“Claude 生成的贡献不收”；30 天 cure 只有少数方案有；专利授权参差；Claude 的定义常漏掉改名、蒸馏、云转售和“Claude Code 里跑别家模型”。
 
@@ -65,13 +65,14 @@
 - **不是给 GPL / AGPL / MPL 代码用的附加条款**。GPLv3 §7 不允许加这类限制；要 copyleft 请用 PerryLink 的七件套、AGPLNC-1.0 等独立撰写的版本。
 - 它也**不解决**这些许可证和 OSI 开源生态的固有冲突——没人能解决这个，只能把话说清楚。
 
-## OpenRAIL-NC-1.0 与 DeepSeekNC-1.0
+## 另外两个独立仓库：OpenRAIL-NC-1.0 与 DeepSeekNC-1.0
 
-[`openrailnc/`](./openrailnc/) 是 **BigScience OpenRAIL-M License**（2022-08-18）原文的最小 No-Claude 变体：原文不动，只加 Claude / Claude-Related Use / Anthropic 三个定义和一份 Attachment B。任何使用 OpenRAIL-M 的模型，版权人都可以直接采用。
+已经拆成各自独立的仓库：
 
-[`deepseeknc/`](./deepseeknc/) 是同一刀套在 **DeepSeek License Agreement 1.0**（DeepSeek 自己改过的 OpenRAIL 系许可，V2/V3 权重用的）上的版本。
+- **[OpenRAIL-NC-1.0](https://github.com/kirkchinese/openrail-nc)** — **BigScience OpenRAIL-M License**（2022-08-18）原文的最小 No-Claude 变体：原文不动，只加 Claude / Claude-Related Use / Anthropic 三个定义和一份 Attachment B。任何使用 OpenRAIL-M 的模型，版权人都可以直接采用。
+- **[DeepSeekNC-1.0](https://github.com/kirkchinese/deepseeknc)** — 同一刀套在 **DeepSeek License Agreement 1.0**（DeepSeek 自己改过的 OpenRAIL 系许可，V2/V3 权重用的）上的版本。
 
-顺带纠正一个常见误会：**DeepSeek 现在不是用 OpenRAIL 开源**。2025-01 的 R1 起，DeepSeek 的代码和权重统一是 **MIT**；V3.2、V4、V4.1-Flash 的模型卡也写 MIT。现行 DeepSeek 权重想加 No-Claude，用 MITNC-1.0 就够。详情见 [`openrailnc/README.md`](./openrailnc/README.md) 与 [`deepseeknc/README.md`](./deepseeknc/README.md)。
+顺带纠正一个常见误会：**DeepSeek 现在不是用 OpenRAIL 开源**。2025-01 的 R1 起，DeepSeek 的代码和权重统一是 **MIT**；V3.2、V4、V4.1-Flash 的模型卡也写 MIT。现行 DeepSeek 权重想加 No-Claude，用 MITNC-1.0 就够。
 
 ## 始皇附则（纯彩蛋，非法律条款）
 
